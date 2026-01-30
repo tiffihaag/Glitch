@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GLITCH // Soul Assembly</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body onload="checkProfile()">
+
+    <div id="terminal-loader">
+        <div id="terminal-text"></div>
+        <button id="boot-btn" class="btn" style="display:none;">[ INITIALIZE ]</button>
+    </div>
+
+    <div id="overlay">
+        <div id="loot-content" class="loot-card"></div>
+    </div>
+
+    <div id="game-container">
+        <div id="phantom-comm"><span id="chatter-text"></span></div>
+        <div class="ghost-sprite" id="ghost">👻</div>
+        <div class="stats">
+            <span>STREAK: <span id="streak-ui">0</span></span>
+            <span id="hallway-ui">SECTOR 1: VENTS</span>
+            <span>SOUL: <span id="progress-ui">0</span>%</span>
+        </div>
+        <div class="word-display" id="word-box"></div>
+        <input type="text" id="user-input" autocomplete="off" spellcheck="false" placeholder="DECRYPTING...">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
